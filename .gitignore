@@ -1,0 +1,31 @@
+# Obsidian 本地界面状态
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache/
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
+
+# 环境变量与密钥（保留可提交的示例文件）
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+secrets.json
+secrets.yaml
+secrets.yml
+credentials.json
+
+# Python 验证产生的缓存
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# 本地日志
+logs/*.log
